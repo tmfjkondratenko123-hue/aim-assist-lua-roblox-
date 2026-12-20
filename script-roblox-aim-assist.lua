@@ -24,7 +24,7 @@ UIS.InputBegan:Connect(function(k, typing)
     if typing or k.KeyCode ~= Enum.KeyCode.Z then return end
     on = not on
     label.Text = on and "ON" or "OFF"
-    label.TextColor3 = on and Color3.fromRGB(0, 255, 100) or Color3.fromRGB(255, 0, 0)
+    label.TextColor3 = on and Color3.fromRGB(0, 255, 0) or Color3.fromRGB(255, 0, 0)
 end)
 
 RunService:BindToRenderStep("AimAssist", 201, function(dt)

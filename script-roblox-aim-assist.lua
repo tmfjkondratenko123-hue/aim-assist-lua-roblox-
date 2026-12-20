@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local UIS = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
 local cam = workspace.CurrentCamera
-local R, STRENGTH = 150, 50
+local R, STRENGTH = 200, 50
 local on = false
 
 local gui = Instance.new("ScreenGui")

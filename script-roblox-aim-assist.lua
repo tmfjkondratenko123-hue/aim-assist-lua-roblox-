@@ -17,14 +17,14 @@ label.Font = Enum.Font.Arcade
 label.TextSize = 32
 label.TextXAlignment = Enum.TextXAlignment.Left
 label.Text = "OFF"
-label.TextColor3 = Color3.fromRGB(255, 50, 50)
+label.TextColor3 = Color3.fromRGB(255, 0, 0)
 label.Parent = gui
 
 UIS.InputBegan:Connect(function(k, typing)
     if typing or k.KeyCode ~= Enum.KeyCode.Z then return end
     on = not on
     label.Text = on and "ON" or "OFF"
-    label.TextColor3 = on and Color3.fromRGB(0, 255, 90) or Color3.fromRGB(255, 50, 50)
+    label.TextColor3 = on and Color3.fromRGB(0, 255, 100) or Color3.fromRGB(255, 0, 0)
 end)
 
 RunService:BindToRenderStep("AimAssist", 201, function(dt)
